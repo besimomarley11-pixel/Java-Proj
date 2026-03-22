@@ -1,0 +1,3 @@
+AddEquipmentDialog$1
+AddEquipmentDialog$EquipmentNameDocument
+AddEquipmentDialog

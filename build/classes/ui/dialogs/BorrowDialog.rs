@@ -1,0 +1,3 @@
+BorrowDialog
+BorrowDialog$1
+BorrowDialog$NameDocument

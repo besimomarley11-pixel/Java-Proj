@@ -1,0 +1,3 @@
+EditEquipmentDialog
+EditEquipmentDialog$NameDocument
+EditEquipmentDialog$1
